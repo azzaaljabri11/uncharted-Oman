@@ -1,0 +1,49 @@
+.auth-page { display: flex; min-height: 100vh; }
+.auth-left { width: 40%; background: var(--green-dark); display: flex; flex-direction: column; }
+
+
+.auth-photo { height: 46%; min-height: 300px; background-size: cover; background-position: center; position: relative; overflow: hidden; }
+
+
+.auth-photo::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  background: inherit;
+  filter: blur(0.5px) brightness(0.65) saturate(0.8);
+}
+
+/* green layer on top, fading into the dark green panel */
+.auth-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(18, 55, 47, 0.35) 0%, rgba(18, 55, 47, 0.55) 60%, #12372f 100%);
+}
+
+/* logo stays on top and sharp */
+.auth-logo { position: absolute; top: 36px; left: 40px; z-index: 2; }
+
+/* ---------- text under the photo ---------- */
+.auth-text { padding: 40px; }
+.auth-text h2 { color: #fff; font-size: 32px; line-height: 1.15; }
+.auth-text p { color: #dfe7e3; margin-top: 12px; max-width: 380px; }
+
+/* ---------- right side (form) ---------- */
+.auth-right { width: 60%; background: var(--bg); position: relative; display: flex; justify-content: center; align-items: center; padding: 90px 20px 40px; }
+.back-home { position: absolute; top: 30px; right: 60px; font-weight: 600; font-size: 14px; text-decoration: none; padding-top: 14px; border-top: 1px solid var(--border); }
+.auth-form { width: 100%; max-width: 500px; }
+
+/* shared form styles for sign in / sign up / reset password */
+.auth-form h1 { font-size: 26px; margin-bottom: 4px; }
+.auth-form .auth-sub { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+.auth-form label { color: var(--heading); font-weight: 600; font-size: 13px; margin-bottom: 6px; }
+.auth-form .form-control { height: 42px; border: 1px solid var(--border); border-radius: 8px; font-size: 14px; }
+.auth-form .form-control:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(29, 111, 87, 0.12); }
+.auth-form .error { color: var(--red); font-size: 12px; margin: 4px 0 0; }
+.auth-form .btn-main { width: 100%; height: 46px; margin-top: 8px; }
+.auth-form .switch-text { text-align: center; font-size: 13px; color: var(--muted); margin-top: 14px; }
+.auth-form .switch-text a { font-weight: 600; text-decoration: none; }
+
+/* small screens: hide the left side */
+@media (max-width: 800px) { .auth-left { display: none; } .auth-right { width: 100%; } }

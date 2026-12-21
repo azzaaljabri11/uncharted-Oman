@@ -1,0 +1,4 @@
+.input-icon { position: relative; }
+.input-icon .form-control { padding-right: 40px; }
+.input-icon svg { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.forgot-link { font-size: 13px; font-weight: 600; text-decoration: none; }

@@ -1,0 +1,4 @@
+.role-tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.role-tab { border: 1px solid var(--border); background: #fff; color: var(--text); border-radius: 20px; padding: 8px 18px; font-size: 14px; }
+.role-tab.active { background: var(--green); border-color: var(--green); color: #fff; font-weight: 600; }
+.auth-form .form-select { height: 42px; border: 1px solid var(--border); border-radius: 8px; font-size: 14px; }
