@@ -1,0 +1,11 @@
+.profile-layout { display: flex; gap: 20px; align-items: flex-start; }
+.profile-card { width: 232px; flex-shrink: 0; background: var(--green-dark); border-radius: 12px; padding: 24px 16px; }
+.profile-card .big-avatar { width: 72px; height: 72px; border-radius: 50%; background: var(--green-light); color: var(--green); font-size: 30px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; }
+.profile-card .card-name { text-align: center; color: #fff; font-weight: 700; font-size: 16px; margin: 0; }
+.profile-card .card-role { text-align: center; color: #b9c9c2; font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin: 8px 0 18px; }
+.profile-card .card-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; margin-top: 4px; border-radius: 8px; font-size: 15px; color: #e3ebe7; text-decoration: none; }
+.profile-card a.card-item:hover { background: rgba(255, 255, 255, 0.06); color: #fff; }
+.profile-card .card-toggle { width: 30px; height: 18px; border-radius: 9px; background: rgba(255, 255, 255, 0.25); position: relative; }
+.profile-card .card-toggle::after { content: ""; position: absolute; left: 2px; top: 2px; width: 14px; height: 14px; border-radius: 50%; background: #fff; }
+.profile-card .card-logout { color: #f0a99f; cursor: pointer; gap: 8px; justify-content: flex-start; margin-top: 14px; }
+.profile-main { flex-grow: 1; }
